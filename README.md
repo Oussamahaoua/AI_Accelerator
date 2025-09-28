@@ -36,7 +36,7 @@ The systolic array efficiently computes matrix multiplication by passing data th
 2. Compile all Verilog files:
 
    ```
-   vlog src/*.v
+   vlog AI_Accelerator/*.v
    ```
 3. Run the provided script:
 
